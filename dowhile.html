@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        /*var nota1;
+        var nota2;
+        do{
+            nota1 = parseFloat(prompt("Digite a nota da prova 1: "));
+        }while(nota1 < 0 || nota1 > 10 || isNaN(nota1));
+        do{
+            nota2 = parseFloat(prompt("Digite a nota da prova 2: "));
+        }while(nota2 <0 || nota2 > 10 || isNaN(nota2));
+        var total = parseFloat(nota1 + nota2 / 2);
+
+        alert("A média é: " + total.toFixed(1));*/
+
+        /*do{
+            var usuario = prompt("Usuário: ");
+            var senha = prompt("Senha: ")
+            if(usuario != "senac" || senha != "1234"){
+                alert("Usuário ou senha incorreto.");
+            }
+        }while(usuario != "senac" || senha != "1234")*/
+    var permanecer;
+    do{
+        var opcao = prompt("1. saldo \n 2. saque \n 3.depósito");
+    }while(opcao > 3 || opcao <=0);
+    do{    
+        var saldo = 1000;
+        
+        do{
+            
+            var saldo = prompt("Digite o valor a depositar (depositos >5): ");
+            if(saldo >=5 || saldo > 10 ){
+                alert("Dinheiro depositado na conta!");
+            }
+            else{
+                alert("Não pode depositar, por favor insira uma nota de R$5 ou mais para depositar.");
+            }
+        }while(saldo > saldo)
+        permanecer = confirm("Deseja fazer outra operação?");
+    }while(permanecer == true);
+
+
+
+    </script>
+</body>
+</html>
